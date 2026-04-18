@@ -1,0 +1,4 @@
+﻿Codex Calculator Suite
+Current version: 2026.04.17
+Updated package contents: rebuilt with scrollable Quick Modes.
+Updated on: 2026-04-18
